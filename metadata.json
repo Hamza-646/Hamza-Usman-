@@ -1,0 +1,6 @@
+{
+  "name": "Developer Portfolio",
+  "description": "A premium, fully responsive, highly customizable professional developer portfolio built with React and Tailwind CSS, featuring light/dark mode, project filtering, and GitHub Pages instructions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
